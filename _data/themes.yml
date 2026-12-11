@@ -2,15 +2,25 @@
 - id: ferroelectrics
   title: Ferroelectrics and memory
   sub: Switchable polarization for low-power memory
+  story: >-
+    Can composition changes lower the switching voltage of ferroelectric nitrides without giving up strong polarization? Work on AlScN and ScGaN benchmarks calculations against experiment, then extends the search to four-element AlScGaN. The resulting maps point to promising compositions, but available comparisons show that coercive fields can still be overestimated.
 - id: optics
   title: Light and optical properties
   sub: Atomically thin crystals, nonlinear optics, and nanoscale light guiding
+  story: >-
+    How do thickness, composition, and surroundings alter the way materials interact with light? Projects range from the indirect-to-direct bandgap change in layered InSe and frequency doubling in single-layer TMDs to doctoral modeling of light waves along metal nanoparticle chains. Each study below focuses on a different physical mechanism.
 - id: magnetism
   title: Magnetism and spin transport
   sub: Spin, charge, and heat in graphene and semiconductors
+  story: >-
+    Can impurities create a magnetic moment in graphene, and could a gate voltage tune it? Related doctoral work modeled how heat and magnetic field affect spin-dependent transport in InSb. These studies use compact models to isolate mechanisms and explore possible controls.
 - id: thermal
   title: Thermal and structural properties
   sub: Expansion, phase transitions, and temperature effects
+  story: >-
+    What changes when real materials are heated? Work here addresses crystal phase transitions in shape-memory alloys and a first-principles route to predict direction-dependent thermal expansion. Together, these projects examine how atomic motion and structure shape material behavior beyond absolute zero.
 - id: software
   title: Computational methods and software
   sub: First-principles methods, ABINIT, and open-source tools
+  story: >-
+    What makes large first-principles studies practical and useful? This work spans computational workflows for thousands of calculations, a community overview of ABINIT, and Raman_spec, an open-source post-processing tool. The projects connect the methods behind material predictions with tools built around them.

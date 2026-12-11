@@ -14,6 +14,10 @@
   page: /research/abinit-overview/
 - citation: '<b>N.A. Pike</b>, O.M. Løvvik. “Calculation of the Anisotropic Coefficients of Thermal Expansion: A First-Principles Approach.” <em>Computational Materials Science</em> 167, 257–263 (2019).'
 - citation: '<b>N.A. Pike</b>, D. Stroud. “Plasmonic Waves on a Chain of Metallic Nanoparticles: Effects of a Liquid-Crystalline Host.” <em>Journal of the Optical Society of America B</em> 30, 1127 (2013).'
-- citation: '<b>N.A. Pike</b>, D. Stroud. “Tight-Binding Model of Adatoms on Graphene: Analytic Density of States, Spectral Function, and Induced Magnetic Moment.” <em>Physical Review B</em> 89, 115428 (2014).'
+- citation: '<b>N.A. Pike</b>, D. Stroud. “Tight-binding model for adatoms on graphene: Analytical density of states, spectral function, and induced magnetic moment.” <em>Physical Review B</em> 89, 115428 (2014).'
+  doi: 10.1103/PhysRevB.89.115428
+  page: /research/graphene-tight-binding/
 - citation: '<b>N.A. Pike</b>, D. Stroud. “Graphene with Adatoms: Tuning the Magnetic Moment with an Applied Voltage.” <em>Applied Physics Letters</em> 105, 052404 (2014).'
+  doi: 10.1063/1.4892573
+  page: /research/graphene-adatom-magnetism/
 - citation: <b>N.A. Pike</b>, D. Stroud. “Model of the Spin-Dependent Seebeck Coefficient of InSb in a Magnetic Field.” <em>Physical Review B</em> 90, 174435 (2014).

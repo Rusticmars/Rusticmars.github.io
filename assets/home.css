@@ -4,8 +4,10 @@ html{scroll-behavior:smooth}
 .hero svg{position:absolute;right:-60px;top:0;width:min(520px,95%);height:100%;opacity:.16;pointer-events:none}
 .hero>*{position:relative}
 h1{font-size:clamp(2.4rem,7vw,3.9rem);line-height:1.05;margin:0 0 .6rem;font-weight:700;letter-spacing:-.02em}
-.sub{font:500 1.15rem/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--muted);margin:0 0 1.5rem;max-width:34rem}
+.sub{font:600 1.15rem/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--accent);margin:0 0 1.5rem;max-width:34rem}
 .lede{font-size:1.2rem;max-width:36rem;margin:0 0 1.5rem}
+.hero-actions,.software-links{display:flex;flex-wrap:wrap;align-items:center;gap:.75rem 1rem;margin:0 0 1.5rem}
+.software-links{margin-bottom:0}
 .stats{display:flex;flex-wrap:wrap;gap:.5rem 2rem;font:.95rem/1.4 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--muted);margin:0;padding:0;list-style:none}
 .stats b{color:var(--ink);font-size:1.15rem}
 section{padding:2.5rem 0;border-top:1px solid var(--line)}
@@ -23,6 +25,7 @@ summary small{display:block;font:.85rem/1.4 system-ui,-apple-system,"Segoe UI",s
 .body{padding:0 1.1rem 1.1rem}
 .body p{margin:0 0 .8rem}
 .body p:last-child{margin:0}
+.body .story{padding:0 0 1rem;margin:0 0 1rem;border-bottom:1px solid var(--line);color:var(--ink)}
 .topic{padding:1.1rem 0 0;margin:1.1rem 0 0;border-top:1px solid var(--line)}
 .topic:first-child{padding-top:0;margin-top:0;border-top:0}
 .topic h4{margin:0;font-size:1.05rem;line-height:1.3}
@@ -41,11 +44,3 @@ summary small{display:block;font:.85rem/1.4 system-ui,-apple-system,"Segoe UI",s
 @media (max-width:34rem){.tl li{grid-template-columns:1fr}}
 
 footer{padding:2rem 0 3rem;color:var(--muted);font:.85rem/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;border-top:1px solid var(--line)}
-
-/* Rolling titles under the name */
-.roll{height:1.5em;overflow:hidden;line-height:1.5em;font-size:clamp(1.3rem,4vw,1.75rem);color:var(--accent);position:relative}
-.roll .track{display:block;animation:roll 18s ease-in-out infinite}
-.roll .track span{display:block;height:1.5em}
-.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-@keyframes roll{0%,21%{transform:translateY(0)}25%,46%{transform:translateY(-1.5em)}50%,71%{transform:translateY(-3em)}75%,96%{transform:translateY(-4.5em)}100%{transform:translateY(-6em)}}
-@media (prefers-reduced-motion:reduce){.roll{height:auto;overflow:visible}.roll .track{display:none}.roll .sr{position:static;width:auto;height:auto;clip:auto;white-space:normal}}

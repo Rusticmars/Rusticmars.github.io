@@ -1,0 +1,36 @@
+---
+full_title: "Can a gate voltage tune magnetism in graphene? | Nicholas A. Pike"
+description: "A plain-language explanation of a tight-binding and mean-field model for gate-tunable magnetism from adatoms on graphene."
+headline: "Can a gate voltage switch magnetism on in graphene?"
+citation: |-
+  N.A. Pike, D. Stroud. “Graphene with adatoms: Tuning the magnetic moment with an applied voltage.” <em>Applied Physics Letters</em> 105, 052404 (2014).
+doi: "10.1063/1.4892573"
+request_title: "Graphene with Adatoms: Tuning the Magnetic Moment with an Applied Voltage (Applied Physics Letters, 2014)"
+short_title: "Gate-tuned magnetism in graphene (Applied Physics Letters, 2014)"
+order: 5
+footer_note: |-
+  Published in <em>Applied Physics Letters</em> 105, 052404 (2014). This page is an explanatory summary for general readers; the paper is the authoritative account.
+---
+<p class="brief"><b>In brief.</b> A small number of atoms attached to graphene can create a magnetic moment. This study used a simple model to ask whether that moment could be controlled by shifting the electrons’ energy with a gate voltage. The model predicts a finite energy range in which the moment exists, so changing the Fermi energy can switch it on or off. This is a theoretical result, not a demonstration of a working device.</p>
+
+<h2>1. The question</h2>
+<p>Pure graphene is not magnetic, but an atom attached to its surface can change the electronic states around it. Earlier work by Pike and Stroud modeled how an adatom can induce a magnetic moment, finding only a very small moment for the hydrogen-like parameters studied. This paper asks whether a moment can be tuned electrically rather than treated as fixed.</p>
+<p>The proposed control is the Fermi energy: the energy that separates occupied from unoccupied electronic states. A gate voltage can shift it by changing the carrier density in graphene; chemical doping can also shift it.</p>
+
+<h2>2. The model</h2>
+<p>The calculation represents graphene with a tight-binding model, in which electrons move between neighboring carbon atoms. A single adatom sits above a carbon atom. Three parameters describe its effect: its energy level, how strongly it is coupled to graphene, and the strength of the electron-electron interaction on the adatom.</p>
+<p>The interaction is treated using a mean-field approximation. The calculation repeatedly updates the number of electrons with each spin on the adatom until the spin-dependent electronic states are self-consistent. The total magnetic moment is then calculated from the difference between the occupied spin-up and spin-down states.</p>
+<p>For the hydrogen-like example, the paper models a dilute system: one adatom per 1,000 graphene carbon atoms. The results describe this idealized model and its chosen parameters.</p>
+
+<h2>3. What the calculation finds</h2>
+<p>The predicted magnetic moment is nonzero only within a limited range of Fermi energies. It appears when the Fermi energy enters the lower spin-dependent band, grows as the two spin populations become more unequal, and falls back to zero once both are filled. A gate voltage that moves the Fermi energy through this range could therefore tune the moment.</p>
+<p>The width and location of this range depend strongly on the adatom’s energy level, its coupling to graphene, and the interaction strength. For parameters intended to describe hydrogen on graphene, the model’s upper cutoff is roughly consistent with an experimental cutoff near 0.5 eV. However, the model does not reproduce the experimentally observed onset near zero energy. The comparison is qualitative, not a precise prediction of a device voltage or magnetic moment.</p>
+
+<h2>4. Why it matters</h2>
+<p>If an adatom-induced magnetic moment can be controlled by an electric field, graphene could offer a way to tune magnetic behavior with voltage—an idea relevant to spin-based electronics. The paper identifies a possible mechanism and the parameters that control it; experiments would still need to establish how reliably the effect can be produced and switched in real devices.</p>
+
+<h2>5. Limitations</h2>
+<p>The model treats a dilute adatom on an ideal graphene sheet and uses a mean-field approximation for the electron interaction. It does not describe vacancies, a disordered distribution of adatoms, or the full structural and spin-orbit effects that could influence a real sample. The calculated switching window also depends on the model parameters, and the mismatch at the experimental onset shows that the model does not capture every feature of the measurements.</p>
+
+<h2>6. Related work</h2>
+<p>This study extends the earlier Pike and Stroud paper on the <a href="{{ '/research/graphene-tight-binding/' | relative_url }}">tight-binding model for adatoms on graphene</a>, which developed the model for how adatoms change graphene’s electronic states and induce a magnetic moment. The present paper focuses on how shifting the Fermi energy can tune that moment.</p>

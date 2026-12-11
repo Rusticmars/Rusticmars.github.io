@@ -45,6 +45,12 @@
     <p>Using a tight-binding model (a simplified quantum description in which electrons hop between neighboring atoms), the adatom’s effect on the available electron states could be calculated analytically rather than only numerically. The calculations show that the adatom transfers a substantial fraction of an electron to the graphene, approximately 70% for parameters appropriate to hydrogen.</p>
     <p>Including the repulsion between electrons on the adatom, the model predicts a threshold: above a critical interaction strength, electrons of one spin direction are favored near the adatom and a net magnetic moment forms. Because graphene’s electron density can be changed with a gate voltage, this moment can be tuned, and in principle switched on and off, by an applied voltage.</p>
     <p>The treatment uses a mean-field approximation, which captures the qualitative picture but not every detail of the magnetism. Lattice distortions and spin-orbit effects were identified as natural extensions.</p>
+  page: /research/graphene-adatom-magnetism/
+  related_page: /research/graphene-tight-binding/
+  related_label: Read the tight-binding model explanation
+  external:
+    url: https://doi.org/10.1103/PhysRevB.89.115428
+    label: read the related tight-binding paper
 - theme: magnetism
   title: Heat, spin, and transport
   where: The Ohio State University, doctoral research

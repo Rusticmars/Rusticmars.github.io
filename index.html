@@ -18,25 +18,32 @@ footer_note: |-
     <rect width="400" height="400" fill="url(#hex)"/>
   </svg>
   <h1>Nicholas A. Pike</h1>
-  <p class="sub roll"><span class="sr">Physicist, Materials Engineer, Chemist, Software Engineer</span><span class="track" aria-hidden="true"><span>Physicist</span><span>Materials Engineer</span><span>Chemist</span><span>Software Engineer</span><span>Physicist</span></span></p>
-  <p class="lede">Every material, from the silicon in a computer chip to the nitride crystals proposed for next-generation memory, owes its behavior to the quantum mechanics of its electrons. This site presents research that predicts that behavior from the atoms alone, spanning magnetism, light, heat, and electric polarization, and explains in plain language what the results mean and why they matter.</p>
+  <p class="sub">Computational materials physicist</p>
+  <p class="lede">I use first-principles simulations to understand and predict how materials behave, from magnetism and optical properties to heat and electric polarization. Here, I explain what the research reveals in accessible language and share tools such as Raman_spec.</p>
+  <p class="hero-actions"><a class="btn" href="#research">Explore the research</a><a class="btn alt" href="#contact">Get in touch</a></p>
   <ul class="stats">
     <li><b>20+</b> peer-reviewed papers</li>
-    <li><b>942</b> citations</li>
-    <li><b>h-index 12</b> (Google Scholar, August 2026)</li>
+    <li><b>973</b> citations (<a href="https://scholar.google.com/citations?user=a2vAidkAAAAJ&amp;hl=en" rel="noopener">Google Scholar</a>, November 2026)</li>
+    <li><b>h-index 12</b> (<a href="https://scholar.google.com/citations?user=a2vAidkAAAAJ&amp;hl=en" rel="noopener">Google Scholar</a>, November 2026)</li>
   </ul>
 </header>
 
 <section id="research">
-  <h2>Research, in plain language</h2>
-  <p class="intro">Research is grouped by theme. Each theme opens to its topics, each with a short explanation of the question being asked and why it matters. The common thread is a single idea: given only the atoms in a material, quantum theory can predict how that material will behave.</p>
+  <h2>Project stories</h2>
+  <p class="intro">Each group connects related projects around a shared question. Open a story for the context and main findings, then follow links to a detailed explanation or the original paper where available.</p>
   <p class="intro">The doctoral topics (magnetism in graphene, light guiding along nanoparticle chains, and spin transport) are the subject of the dissertation <em>Energy Dispersion, Magnetism, and Transport in Three Condensed Matter Systems</em> (The Ohio State University, 2015; advisor Prof. David Stroud).</p>
 {% include research-themes.html %}
 </section>
 
+<section id="software">
+  <h2>Software</h2>
+  <p class="intro">I develop open-source tools for computational materials research. Raman_spec turns ABINIT output into Raman spectra and reports mode-by-mode results.</p>
+  <p class="software-links"><a class="btn alt" href="{{ '/software/raman-spectra/' | relative_url }}">Explore Raman_spec</a><a href="https://github.com/Rusticmars/Raman_Spectra" rel="noopener">View the source on GitHub</a></p>
+</section>
+
 <section id="publications">
   <h2>Selected publications</h2>
-  <p class="intro">Nine of more than twenty papers, including four from the doctoral work (the last four listed). A complete list, or a copy of any paper, is available <a href="#contact">on request</a>.</p>
+  <p class="intro">Nine of more than twenty papers, including four from the doctoral work (the last four listed). See <a href="https://scholar.google.com/citations?user=a2vAidkAAAAJ&amp;hl=en" rel="noopener">Google Scholar</a> for the complete list; copies of papers are available <a href="#contact">on request</a>.</p>
   {% include publications-list.html %}
 </section>
 
@@ -49,9 +56,9 @@ footer_note: |-
 
 <section id="contact">
   <h2>Get in touch</h2>
-  <p class="intro">Questions about the research, or about physics more generally, are welcome.</p>
+  <p class="intro">Get in touch about research questions, collaborations, consulting, speaking, or Raman_spec and other software.</p>
   <a class="btn" href="https://www.linkedin.com/in/nicholas-pike-physics/" rel="noopener">Connect on LinkedIn</a>
-  <h3 style="margin-top:2rem">Request a paper or send a question</h3>
+  <h3 style="margin-top:2rem">Send a message or request a paper</h3>
   {% include contact-form.html %}
 </section>
 
