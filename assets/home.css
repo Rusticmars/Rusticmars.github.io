@@ -22,6 +22,11 @@ section{padding:2.5rem 0;border-top:1px solid var(--line)}
 h2{font-size:1.7rem;line-height:1.2;margin:0 0 .5rem;letter-spacing:-.01em}
 h3{font-size:1.1rem;margin:0}
 .intro{color:var(--muted);margin:0 0 1.5rem}
+.work-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,12rem),1fr));gap:1rem}
+.work-grid>div{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:1rem}
+.work-grid h3{color:var(--accent)}
+.work-grid p{margin:.5rem 0 0}
+.work-contact{margin:1.25rem 0 0}
 
 /* Research topics */
 details{background:var(--surface);border:1px solid var(--line);border-radius:6px;margin:0 0 .75rem}
