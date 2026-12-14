@@ -58,6 +58,7 @@
     <p>Electrons carry spin as well as charge. The Seebeck effect converts a temperature difference into an electrical voltage; its spin-dependent counterpart relates heat flow to a flow of spin. Such effects belong to spintronics, the effort to build devices that use spin to process or store information.</p>
     <p>The material studied was indium antimonide (InSb), a semiconductor. In a strong magnetic field, electron energies split into discrete Landau levels. Experiments on electron-doped InSb had found oscillations in spin transport far larger than previously seen in semiconductors. A simple model, combining Landau levels with the Zeeman energy of spin in a field and a Boltzmann transport treatment, shows that the spin-dependent Seebeck coefficient oscillates with magnetic field each time the Fermi energy crosses the bottom of a Landau subband, giving qualitatively correct predictions.</p>
     <p>Calculations were carried out at low temperature (about 4.5 K). Including spin-orbit interaction was proposed as the route to a transverse spin Seebeck effect.</p>
+  page: /research/insb-spin-seebeck/
 - theme: thermal
   title: How materials respond to temperature
   where: University of Oslo, 2017 to 2019

@@ -20,4 +20,6 @@
 - citation: '<b>N.A. Pike</b>, D. Stroud. “Graphene with Adatoms: Tuning the Magnetic Moment with an Applied Voltage.” <em>Applied Physics Letters</em> 105, 052404 (2014).'
   doi: 10.1063/1.4892573
   page: /research/graphene-adatom-magnetism/
-- citation: <b>N.A. Pike</b>, D. Stroud. “Model of the Spin-Dependent Seebeck Coefficient of InSb in a Magnetic Field.” <em>Physical Review B</em> 90, 174435 (2014).
+- citation: <b>N.A. Pike</b>, D. Stroud. “Model for the spin-dependent Seebeck coefficient of InSb in a magnetic field.” <em>Physical Review B</em> 90, 174435 (2014).
+  doi: 10.1103/PhysRevB.90.174435
+  page: /research/insb-spin-seebeck/

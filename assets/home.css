@@ -1,15 +1,23 @@
 /* Overview page only */
 html{scroll-behavior:smooth}
-.hero{position:relative;padding:3.5rem 0 3rem;overflow:hidden}
-.hero svg{position:absolute;right:-60px;top:0;width:min(520px,95%);height:100%;opacity:.16;pointer-events:none}
-.hero>*{position:relative}
+.hero{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:1.5rem;align-items:center;padding:3.5rem 0 3rem}
+.hero-content{min-width:0}
+.hero-art{display:grid;place-items:center;min-width:0;aspect-ratio:1;border:1px solid var(--line);border-radius:50%;background:var(--surface);overflow:hidden}
+.hero-art svg{display:block;width:100%;height:auto;color:var(--lattice)}
+.lattice-halo{fill:none;stroke:currentColor;stroke-width:1;opacity:.18}
+.lattice-lines{fill:none;stroke:currentColor;stroke-width:1.2;opacity:.42}
+.lattice-nodes{fill:currentColor;opacity:.8}
+.lattice-pulses{fill:none;stroke:currentColor;stroke-width:1.5;opacity:.45;animation:lattice-pulse 5s ease-in-out infinite}
+@keyframes lattice-pulse{0%,100%{opacity:.15}50%{opacity:.65}}
 h1{font-size:clamp(2.4rem,7vw,3.9rem);line-height:1.05;margin:0 0 .6rem;font-weight:700;letter-spacing:-.02em}
 .sub{font:600 1.15rem/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--accent);margin:0 0 1.5rem;max-width:34rem}
 .lede{font-size:1.2rem;max-width:36rem;margin:0 0 1.5rem}
 .hero-actions,.software-links{display:flex;flex-wrap:wrap;align-items:center;gap:.75rem 1rem;margin:0 0 1.5rem}
 .software-links{margin-bottom:0}
-.stats{display:flex;flex-wrap:wrap;gap:.5rem 2rem;font:.95rem/1.4 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--muted);margin:0;padding:0;list-style:none}
+.stats{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:.5rem 2rem;font:.95rem/1.4 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--muted);margin:0;padding:1.25rem 0 0;border-top:1px solid var(--line);list-style:none}
 .stats b{color:var(--ink);font-size:1.15rem}
+@media (max-width:38rem){.hero{grid-template-columns:1fr;padding-top:2rem}.hero-art{width:min(16rem,70%);justify-self:center;grid-row:2}.stats{grid-column:auto}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.lattice-pulses{animation:none}}
 section{padding:2.5rem 0;border-top:1px solid var(--line)}
 h2{font-size:1.7rem;line-height:1.2;margin:0 0 .5rem;letter-spacing:-.01em}
 h3{font-size:1.1rem;margin:0}
